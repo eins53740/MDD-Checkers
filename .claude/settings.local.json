@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs head:*)",
+      "Bash(find:*)",
+      "Bash(\"C:/Github/BD/MDD_Checkers/_bmad-output/planning-artifacts/prd.md\":*)",
+      "WebSearch",
+      "mcp__github-secil-bsdias__get_me",
+      "mcp__plugin_github_github__get_me",
+      "mcp__plugin_github_github__create_repository"
+    ]
+  }
+}
