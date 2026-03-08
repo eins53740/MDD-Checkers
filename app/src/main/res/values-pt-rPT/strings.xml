@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MDD Checkers</string>
+    <string name="home_subtitle">Jogo de damas com pecas vivas</string>
+
+    <!-- Menu items -->
+    <string name="menu_play">Jogar</string>
+    <string name="menu_families">Familias</string>
+    <string name="menu_settings">Definicoes</string>
+    <string name="menu_about">Sobre</string>
+
+    <!-- Navigation -->
+    <string name="back">Voltar</string>
+
+    <!-- About screen -->
+    <string name="about_version">Versao %1$s</string>
+    <string name="about_author">Autor: %1$s</string>
+    <string name="about_last_modified">Ultima modificacao: %1$s</string>
+    <string name="about_description">Um jogo de damas familiar onde as pecas ganham vida com personalidade. Joga com as caras da tua familia e ve-as reagir!</string>
+</resources>
