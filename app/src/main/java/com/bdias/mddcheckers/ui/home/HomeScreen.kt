@@ -10,7 +10,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Info
-import androidx.compose.material.icons.filled.People
+import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material3.Button
@@ -71,7 +71,7 @@ fun HomeScreen(
 
             HomeMenuButton(
                 text = stringResource(R.string.menu_families),
-                icon = { Icon(Icons.Default.People, contentDescription = null, modifier = Modifier.size(24.dp)) },
+                icon = { Icon(Icons.Default.Person, contentDescription = null, modifier = Modifier.size(24.dp)) },
                 onClick = onFamiliesClick
             )
 
